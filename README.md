@@ -43,15 +43,14 @@ gantt
 ## 4. 專題 PERT/CPM 圖
 
 ```mermaid
-%%{init: {'flowchart': {'htmlLabels': false}}}%%
-graph TD
-    A[任務1：定案與分工 - 10天] --> B[任務2：需求與使用案例 - 15天]
-    B --> C[任務3：UML系統設計 - 16天]
-    B --> D[任務4：UI分鏡板設計 - 18天]
-    C --> E[任務5：資料庫ERD設計 - 10天]
-    D --> F[任務6：原型實作與測試 - 20天]
+graph LR
+    A["任務1：定案與分工<br/>(10天)"] --> B["任務2：需求與使用案例<br/>(15天)"]
+    B --> C["任務3：UML系統設計<br/>(16天)"]
+    B --> D["任務4：UI分鏡板設計<br/>(18天)"]
+    C --> E["任務5：資料庫ERD設計<br/>(10天)"]
+    D --> F["任務6：原型實作與測試<br/>(20天)"]
     E --> F
-    F --> G[任務7：期末報告準備 - 11天]
+    F --> G["任務7：期末報告準備<br/>(11天)"]
 
     style A fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
     style B fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
