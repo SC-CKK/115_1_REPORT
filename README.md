@@ -43,20 +43,23 @@ gantt
 ## 4. 專題 PERT/CPM 圖
 
 ```mermaid
-flowchart TD
-    A["[1] 定案與分工 (10天)"] --> B["[2] 需求與使用案例 (15天)"]
-    B --> C["[3] UML 系統設計 (16天)"]
-    B --> D["[4] UI 分鏡板設計 (18天)"]
-    C --> E["[5] 資料庫 ERD 設計 (10天)"]
-    D --> F["[6] 原型實作與測試 (20天)"]
+%%{init: {'flowchart': {'htmlLabels': false}}}%%
+graph TD
+    A[任務1：定案與分工 - 10天] --> B[任務2：需求與使用案例 - 15天]
+    B --> C[任務3：UML系統設計 - 16天]
+    B --> D[任務4：UI分鏡板設計 - 18天]
+    C --> E[任務5：資料庫ERD設計 - 10天]
+    D --> F[任務6：原型實作與測試 - 20天]
     E --> F
-    F --> G["[7] 期末報告準備 (11天)"]
+    F --> G[任務7：期末報告準備 - 11天]
 
-    classDef critical fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
-    classDef normal fill:#1f2937,stroke:#6b7280,stroke-width:1px,color:#ffffff
-
-    class A,B,C,E,F,G critical
-    class D normal
+    style A fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style B fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style C fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style E fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style F fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style G fill:#3d1a1a,stroke:#ff4d4d,stroke-width:2px,color:#ffffff
+    style D fill:#1f2937,stroke:#6b7280,stroke-width:1px,color:#ffffff
 ```
 
 * **關鍵路徑**：`1 → 2 → 3 → 5 → 6 → 7`（總計 82 天，涵蓋 10/1 ～ 12/21）
